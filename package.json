@@ -1,0 +1,27 @@
+{
+  "name": "wdio-saucedemo-login-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "wdio": "wdio run ./wdio.conf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@wdio/cli": "^9.20.0",
+    "@wdio/devtools-service": "^10.0.1",
+    "@wdio/local-runner": "^9.20.0",
+    "@wdio/mocha-framework": "^9.20.0",
+    "@wdio/selenium-standalone-service": "^8.14.0",
+    "@wdio/spec-reporter": "^9.20.0",
+    "chromedriver": "^142.0.2",
+    "geckodriver": "^6.0.2",
+    "selenium-standalone": "^10.0.2",
+    "stack-trace": "^1.0.0-pre2",
+    "webdriverio": "^9.20.0"
+  }
+}
