@@ -19,7 +19,8 @@
     "@wdio/selenium-standalone-service": "^8.14.0",
     "@wdio/spec-reporter": "^9.20.0",
     "chromedriver": "^142.0.2",
-    "geckodriver": "^6.0.2",
+    "expect-webdriverio": "^5.5.0",
+    "geckodriver": "^6.1.0",
     "selenium-standalone": "^10.0.2",
     "stack-trace": "^1.0.0-pre2",
     "webdriverio": "^9.20.0"
